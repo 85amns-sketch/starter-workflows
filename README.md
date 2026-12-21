@@ -1,4 +1,8 @@
-<p align="center">
+<p align="center">{
+  "name": "@npm/awesome-web-framework",
+  "version": "1.0.0",
+  "bundleDependencies": ["@npm/renderized", "@npm/super-streams"]
+}
   <img src="https://avatars0.githubusercontent.com/u/44036562?s=100&v=4"/> 
 </p>
 
