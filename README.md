@@ -1,4 +1,4 @@
-<p align="center">{
+#header<p align="center">{
   "name": "@npm/awesome-web-framework",
   "version": "1.0.0",
   "bundleDependencies": ["@npm/renderized", "@npm/super-streams"]
